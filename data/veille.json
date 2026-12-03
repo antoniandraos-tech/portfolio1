@@ -1,5 +1,78 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": null,
-  "articles": []
+  "updated": "2026-12-03T12:06:44+00:00",
+  "articles": [
+    {
+      "title": "Les géants de l'IA paieront-ils les auteurs pour leurs œuvres ?",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTRaTGtjWHFjMTVpRjJGTUZYbkYzZkNJMkswVDh1VGZFV2lfRzhfN0JEOUowWUVLMzQtQjBQc1hVcDdaTVBSdzNzdTI3UVFLZE5IVWQyTEwyLTQtazkwTkNiaWVEa2FJNS1uRHpEeTB1bzBBM3hHZ29uR0tUVVRyUzBTZDQyUWY3YV8wNGtDVVlhZ1BmeFp0N0ltXy1yWTZGenJQUzZ1Znc?oc=5",
+      "source": "Clubic.com",
+      "date": "2026-12-03T06:30:00+00:00"
+    },
+    {
+      "title": "Google attaquée en justice pour l’intégration forcée de Gemini dans les écoles américaines",
+      "link": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/",
+      "source": "Next",
+      "date": "2026-12-02T11:27:18+00:00"
+    },
+    {
+      "title": "Apple accuse OpenAI d’avoir dérobé 481 secrets d’affaires",
+      "link": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/",
+      "source": "Next",
+      "date": "2026-12-02T08:28:00+00:00"
+    },
+    {
+      "title": "L'Algérie prend la présidence du Comité permanent du droit d'auteur de l'OMPI",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmc3Q1NFcjVETUVVMkVldHp3dmZlOE04Q25aMi1WblRTenVQWTRRMDlHcWFTc0VVRFBNT2JvUk9oODMzNXpSNFRoRTFpaFpVWUxKNnpPcVYtbGwzc3ZYMk9PT00yZ1VNOE9wMUNNdVZUY0dIcFFrQ1o1SWM5amlRNzNrTUt1bmVuMEVweFlrTUw3R1ZyM3pPaEdnWU0xcDU3N0ZpMkxWQ280cUVIeWRJT2xrTDRneC1qTnpBSUl3?oc=5",
+      "source": "وكالة الأنباء الجزائرية",
+      "date": "2026-12-01T17:31:00+00:00"
+    },
+    {
+      "title": "Bande dessinée, illustration et IA générative : une machine à greffe ?",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOXpndmFMV3lPcjg5em52a0gwZzEwS0Q4dFVZWWJGMVRXME44MmVEZ1R0V3pQejRlNEtHYVRNelFzdVRETVRjWnhkNk8zRC03UFRkbnRSQ1JwLUFQenFj?oc=5",
+      "source": "Fabula, la recherche en littérature",
+      "date": "2026-11-30T17:03:15+00:00"
+    },
+    {
+      "title": "OpenAI accuse Apple de tout faire pour empêcher le lancement de ses futurs appareils IA",
+      "link": "https://siecledigital.fr/2026/11/30/openai-accuse-apple-de-tout-faire-pour-empecher-le-lancement-de-ses-futurs-appareils-ia/",
+      "source": "Siècle Digital",
+      "date": "2026-11-30T11:15:39+00:00"
+    },
+    {
+      "title": "OpenAI demande à la justice indienne de juger que le droit d’auteur ne peut pas s’appliquer à l’entraînement de modèles d’intelligence artificielle (IA) réalisé à l’étranger",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVBOZ2REdUt4WnE2VVVSTHlTMENzWEI5dWFsYVpxSFNMUXJLYVJLR0p6YkJhLU9QQllKTzgybG5jYW9qTW1pMG1talhHanh4bTFKTDU4cEMxMmVoX29MSDBmRjMyZHRLSUtxR2NKaXJSRmVmUDBFQnAzTlgzLU51Z2tGeGJmektlbzJOTE45UnpSd1BucWxjaEt1cU9Sel82ZHdtR2ROTXJXMUZRbkROYy1tU3MwV3ByTjc4WlJRcjNBNVlub2hWY2oyNU50eG5fbXAxUmhBYTFLeXlwNmJlamRqLU00dzNPTDFmcmw5Zw?oc=5",
+      "source": "Zonebourse",
+      "date": "2026-11-30T08:41:29+00:00"
+    },
+    {
+      "title": "[Tribune] L’IA, auteur sans visage : ce que la réforme du droit d’auteur laisse en suspens",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNVZNT3RDM3hJQUFPMXVkNVFRRU1mVEphTVJJNGZ6clZCYlgteEJzeGNwdDFJdUNKZkpqR1BmU2djNWNKaUhFVjYtSF9WTmVHb3NQeHV3X0h2cHljT3Q1ZHNqOGZhaXQ3ZFRNU3JDZGxXTFoxV1pDdWs2U1RBbUdCbmZBb3N0ZGd2aDkwNGpzdFoyLUZXVnk1V1h0TGhDYXoxMnRKZ0VGazRPWW1RQnJFQk1NN3FveXQ0Xy15bno0T1JUZzRhLTZJ?oc=5",
+      "source": "Telquel.ma",
+      "date": "2026-11-23T12:03:02+00:00"
+    },
+    {
+      "title": "IA générative : une avancée décisive à l’Assemblée nationale, le combat continue",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX0VTeHZrWTEtODg4TWlPQ1NQeHBBMV9GZVdvWEw4SWpFY0FiaWpLV1pPc0ZFRk1YZ1NxSFdnS09NZDFYNGhYbUI0UFRHbVc0Qk9ReDM4dXFVVmhjN3M4YnBYOFJCclZHMFFMNTJUSFl5dEhSbmptOGVwQk4zLVl3ZFNJTFVaWTNMa2gzZG9NdDNYTmlzVUk0aGFTcXdHSnJyOElHMGpRdDdFQVBBQmJ2WVBIdy1VemU3cUFVS18wWlFQNm45SlpHYjdR?oc=5",
+      "source": "La Sacem",
+      "date": "2026-11-20T08:00:00+00:00"
+    },
+    {
+      "title": "[Màj] IA et droit d’auteur : le texte de Laure Darcos encore repoussé à l’Assemblée",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHhUdkNob1J0aDEya04yemxNd051MWZXaFVQN0VTak9Pd2Uwd0VWQzZzQjI2RVN0dTlLT25JQlNUZ2p2NV9XdllDS3AxU3FCMkNPcmlZQkIzeUF1SXlPMFRObW5aN19rcE11Y19vR2FwUm1yOUV2eHVHaTJZUGkyTjdBTUxGWFp3dHU1cnZvTXlRdXRWakM0dFJuenFDMkZxWEtvS21kLVJ3WVk?oc=5",
+      "source": "next.ink",
+      "date": "2026-11-20T08:00:00+00:00"
+    },
+    {
+      "title": "Iron Man est protégé, le style des artistes non : l’angle mort du droit d’auteur face à l’IA",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMDdvdWE2cEtFa3ZDYU8xaC1iNTFmSWtKT2EwVFFJaUp0cUlVejRPbE00RjhZNjIwRjFUNV94NXllRm5HYmUxb2hIZDFQRWhVRzh4Z09DalZOblgwWGo4dFEzdmNkZ0JQSEk2Y1hJSEJYSmZRUmF3eHZrR2VHVWZuRkFTcGFJRS11dGNHUldoS1BuR3RHUlZF?oc=5",
+      "source": "BDM",
+      "date": "2026-11-16T08:00:00+00:00"
+    },
+    {
+      "title": "Violation du droit d’auteur | Le tribunal autorise l’action en justice de médias contre OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcE9aWkstc0JkVWpCYjJ2Y0FCcXJsUlJxTGRrSFJ6anhyWkdTTzhXelpGMEZfcy1DOXhhQ3VlNGptNlNMeHUxZXZkVUtaZFJrdlRTVHNybnN5MTVMTm9Fa09rRl9lMUJXRG5DNU1yMm0ybjRreEJoQ29NVEFsbHlvMEI5SDhxZGFQeE5NZWZKeHQ3UDVQT1pYcFlYRV9xUTVINFVSN2sxMnF2WWt5eXdtS19OY0JxQWhfUHo5OVBsb01mTjBvSVhfa1AxaUFwRGlUWGZDTzY0dnJvaTRIRFN0LQ?oc=5",
+      "source": "La Presse",
+      "date": "2026-11-13T08:00:00+00:00"
+    }
+  ]
 }
