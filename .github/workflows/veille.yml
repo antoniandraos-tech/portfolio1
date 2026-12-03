@@ -1,0 +1,31 @@
+name: Mise à jour de la veille technologique
+
+on:
+  schedule:
+    - cron: "0 6 * * *"    # tous les jours à 06:00 (heure UTC)
+  workflow_dispatch:        # permet aussi de la lancer à la main (bouton "Run workflow")
+
+permissions:
+  contents: write           # nécessaire pour enregistrer data/veille.json dans le dépôt
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v6
+
+      - name: Collecter les articles
+        run: python3 scripts/veille.py
+
+      - name: Enregistrer s'il y a du nouveau
+        run: |
+          if [ -n "$(git status --porcelain data/veille.json)" ]; then
+            git config user.name "veille-bot"
+            git config user.email "veille-bot@users.noreply.github.com"
+            git add data/veille.json
+            git commit -m "Mise à jour automatique de la veille"
+            git push
+          else
+            echo "Rien de nouveau, rien à enregistrer."
+          fi

@@ -14,7 +14,7 @@ body{
 .Bienvenue{
   position: relative; 
   width: 100%;
-  min-height: 100vh; 
+  min-height: 70vh; 
   display: flex;
   align-items: center;
   justify-content: center;
@@ -46,8 +46,8 @@ h1 {
 
 
 .section {
-  padding: 100px;
-  margin-bottom: 100px;
+  padding: 60px 40px;
+  margin-bottom: 0;
 }
 
 .boxed {
@@ -146,7 +146,7 @@ color:aliceblue;
 
 .projets {
   height: auto;
-  aspect-ratio: 1/1;
+  aspect-ratio: 16/9;
   position: relative;
   width: 100%;
   margin: 0;
@@ -210,7 +210,7 @@ border-radius: 10px;
   justify-content: center;
   gap: 80px;
   flex-wrap: wrap;
-  margin-top: 40px;
+  margin-top: 10px;
 
 }
 
@@ -252,7 +252,7 @@ border-radius: 10px;
   justify-content: center;
   gap: 40px;
   flex-wrap: wrap;
-  margin-top: 40px;
+  margin-top: 10px;
   width: 100%;
 }
 
@@ -285,7 +285,7 @@ border-radius: 10px;
 h2 {
   color: aliceblue;
   text-align: center;
-  margin: 10% 0;
+  margin: 0 0 30px 0;
 }
 .skill-item .skill {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
@@ -300,3 +300,65 @@ h2 {
   filter: drop-shadow(0 0 10px rgba(255, 255, 255, 0.3));
 }
 
+
+/* ===== Veille technologique automatisée (js/veille.js) ===== */
+.veille-suite {
+  padding-top: 0;
+}
+
+.veille-maj {
+  display: block;
+  text-align: center;
+  color: #aaa;
+  font-size: 0.9rem;
+  margin: -10px 0 25px 0;
+}
+
+.veille-liste {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.veille-liste.veille-vide {
+  display: block;
+  text-align: center;
+  color: aliceblue;
+}
+
+.veille-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #333;
+  border-radius: 15px;
+  padding: 20px;
+  text-decoration: none;
+  color: aliceblue;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.veille-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(255, 255, 255, 0.15);
+}
+
+.veille-source {
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #ff5a5a;
+}
+
+.veille-titre-article {
+  font-size: 1.05rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.veille-date {
+  margin-top: auto;
+  font-size: 0.85rem;
+  color: #aaa;
+}
