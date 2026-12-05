@@ -1,7 +1,13 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-04T14:12:22+00:00",
+  "updated": "2026-12-05T15:02:18+00:00",
   "articles": [
+    {
+      "title": "Tribunal de Nivelles : ouverture du procès d’un trentenaire pédocriminel, le parquet demande 12 ans de prison",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXN6RlBsbUR5eHcwU0J4NVFpOUw4WjVpbGlaTEU5X0RBZnNyZEcwaDVYZVV2RzNiMVF1RkR3WXFtUnlJdGhNYmhpS2RPQXlac2FhTXJRdExCSUUwZE15YS1mYmNXMG94a2kxdk53OVZnOU9xclVkUWsycVh0MGUzUVI3ZmVCVEtpRmhvYklZeXE2QXY5XzVoYkR0T2pMaG5YQWVidGJ2dm96VDF1WTFwQWc4MUtzRUF4aE5EQXlHY3htMFBMNjhRZVhoWTFDVVY2aUl3MDlkTEpUZk0?oc=5",
+      "source": "RTBF",
+      "date": "2026-12-03T18:48:43+00:00"
+    },
     {
       "title": "IA: 13 pays de l'UE veulent que les créateurs soient rémunérés",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc0FDdWl1TVlfQ2xEMnkyNnZydzd3WnRHZGp1VHFZeGREU0tjRnE5R2dQbUZ1b20xTTVIOE1SU084UVRmSlZlOURUUjNqQ0d4RW1UWW91UEhQbTdUR290d21GTl9FUHZabS1XX3NlajJ6SkJtc1lXYkNJQkZPMk02MERTX2lkNFpmYXhGc0R1bHItUm5QUWdMME1tTzRyZw?oc=5",
@@ -51,6 +57,12 @@
       "date": "2026-12-01T12:38:26+00:00"
     },
     {
+      "title": "OpenAI demande à la cour de Delhi de limiter la portée du droit indien d’auteur sur l’entraînement de l’IA à l’étranger",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9VRFRhZUpWREdRVGRvOHBpcXBiYmlMQnlUUG1GZHdXNVJNS2toN1k4SDJPRjNKN0JXSWk5MXp1N0NGTjZkSXJ1eFpwbUFrNGRvdzJXVWN1ZWM4SEd6Vkt4OU4tQU13Ml9jaDlR?oc=5",
+      "source": "Mezha.net",
+      "date": "2026-12-01T09:41:14+00:00"
+    },
+    {
       "title": "Bande dessinée, illustration et IA générative : une machine à greffe ?",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GOXpndmFMV3lPcjg5em52a0gwZzEwS0Q4dFVZWWJGMVRXME44MmVEZ1R0V3pQejRlNEtHYVRNelFzdVRETVRjWnhkNk8zRC03UFRkbnRSQ1JwLUFQenFj?oc=5",
       "source": "Fabula, la recherche en littérature",
@@ -61,18 +73,6 @@
       "link": "https://siecledigital.fr/2026/11/30/openai-accuse-apple-de-tout-faire-pour-empecher-le-lancement-de-ses-futurs-appareils-ia/",
       "source": "Siècle Digital",
       "date": "2026-11-30T11:15:39+00:00"
-    },
-    {
-      "title": "OpenAI demande à un tribunal indien de juger que le droit d’auteur ne peut s’appliquer à l’entraînement de modèles d’intelligence artificielle (IA) réalisé à l’étranger",
-      "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQy1WNFRteEVXMzdXWk9VYnpqOFdCYzIxcWEyZS1mcjhscHVVNmtCa3NGZDBERmZQXy01c2FiN0hoWUxITjNCVHhKZW9NSDlScjN5Smc4RldGYy1NcTA1b3Q0ZzdzMUR5dXFhUkNBbUtPRDUyUFkzVTd1WHlRVGVaRTZRenZ5Z2Fxbm9oUldzLVhxdHYzVXc1d1Bhckl3WC1nVUR4SU9IMWY0ZDFSZGVVT3JlY01RcFBHUFNjVHJBUDNQZ1Azb3preVZhZFdfMTlESjB3ODNzRkhlay1tRl9SMVh1Z3NmVFpQdlZUbG13?oc=5",
-      "source": "Zonebourse Suisse",
-      "date": "2026-11-30T08:41:29+00:00"
-    },
-    {
-      "title": "OpenAI demande à la justice indienne de juger que le droit d’auteur ne peut pas s’appliquer à l’entraînement de modèles d’intelligence artificielle (IA) réalisé à l’étranger",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQcVBOZ2REdUt4WnE2VVVSTHlTMENzWEI5dWFsYVpxSFNMUXJLYVJLR0p6YkJhLU9QQllKTzgybG5jYW9qTW1pMG1talhHanh4bTFKTDU4cEMxMmVoX29MSDBmRjMyZHRLSUtxR2NKaXJSRmVmUDBFQnAzTlgzLU51Z2tGeGJmektlbzJOTE45UnpSd1BucWxjaEt1cU9Sel82ZHdtR2ROTXJXMUZRbkROYy1tU3MwV3ByTjc4WlJRcjNBNVlub2hWY2oyNU50eG5fbXAxUmhBYTFLeXlwNmJlamRqLU00dzNPTDFmcmw5Zw?oc=5",
-      "source": "Zonebourse",
-      "date": "2026-11-30T08:41:29+00:00"
     }
   ]
 }
