@@ -1,7 +1,13 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-07T18:10:09+00:00",
+  "updated": "2026-12-08T17:32:29+00:00",
   "articles": [
+    {
+      "title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
+      "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
+      "source": "Next",
+      "date": "2026-12-08T15:44:15+00:00"
+    },
     {
       "title": "Droit d’auteur : une cour d’appel américaine rouvre la voie à une plainte contre OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSl9LUnptVWpsbDFvTzNONmpiMUtnMVBmUEQ4RDhpVnpJRnZQaGFicWlRMWZ6UWJsaUVOQkd2dTh3endCamNYSEZPVnU4TW5ZYjBoZmEzZWFiSGl0cVpvMGcxOGtYeHJlWXlWMHRjc2k3RlU4d2NTS2FSWm5SYWV0eE5mZDhPaWtJeGpWT2VXOVZ3VXM2dmVaNkZNMjFMdXV2R0ZxOTR2TUlmUQ?oc=5",
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHVrLS1MeUwtX1h0RmNBQ1BFSUN5U21pZ2FwWnd6QmxIRldzeHJjTmJuTkhJTHRrVEd2U0l0MzVOTDd4WENFM0N5MUo5VlM3ZDlISVBRWWg4OFl6VTRwUktQalZvU2lfdVZGbnVpbENiRU4xdnZBNjBUOHRUZTlValdjOA?oc=5",
       "source": "Vietnam.vn",
       "date": "2026-12-02T08:00:00+00:00"
-    },
-    {
-      "title": "L'Algérie prend la présidence du Comité permanent du droit d'auteur de l'OMPI",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQmc3Q1NFcjVETUVVMkVldHp3dmZlOE04Q25aMi1WblRTenVQWTRRMDlHcWFTc0VVRFBNT2JvUk9oODMzNXpSNFRoRTFpaFpVWUxKNnpPcVYtbGwzc3ZYMk9PT00yZ1VNOE9wMUNNdVZUY0dIcFFrQ1o1SWM5amlRNzNrTUt1bmVuMEVweFlrTUw3R1ZyM3pPaEdnWU0xcDU3N0ZpMkxWQ280cUVIeWRJT2xrTDRneC1qTnpBSUl3?oc=5",
-      "source": "وكالة الأنباء الجزائرية",
-      "date": "2026-12-01T17:31:00+00:00"
     }
   ]
 }
