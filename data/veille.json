@@ -1,12 +1,30 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-08T17:32:29+00:00",
+  "updated": "2026-12-09T19:51:29+00:00",
   "articles": [
+    {
+      "title": "Le New York Times accuse Grok d’exploiter des millions d’articles sans autorisation",
+      "link": "https://siecledigital.fr/2026/12/09/le-new-york-times-accuse-grok-dexploiter-des-millions-darticles-sans-autorisation/",
+      "source": "Siècle Digital",
+      "date": "2026-12-09T16:12:33+00:00"
+    },
+    {
+      "title": "Les entreprises se préparent à l’IA. Sont-elles prêtes pour les procès ?",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNT0RramN0NHg0TVA2WmR1a2lEVmR5ZHZSMkxaY3lUSHhPSk1RekdyZ3U5XzlwRU1xX3BiUWROYTU1eFd1QUtOWnA4UmhTQVh4cXpVcnZhcW44Wl9Zdk5JdFhZMzZ5SnRMWGZYeHJWQUM2RnRiM1B1UTItamJMVFNkR0hORzhUeVh3SmJiQzRHdEtWNUpHUDdhSFdKdkUwc2s1ZnZTUG96cmJhTi10eGdlZ2JtS0Z5Rnh2UXkxbGthS2xYUkhhYl9SYQ?oc=5",
+      "source": "Challenges",
+      "date": "2026-12-09T13:13:05+00:00"
+    },
     {
       "title": "Copyright : le New York Times attaque SpaceX pour l’entrainement de Grok",
       "link": "https://next.ink/272891/copyright-le-new-york-times-attaque-spacex-pour-lentrainement-de-grok/",
       "source": "Next",
       "date": "2026-12-08T15:44:15+00:00"
+    },
+    {
+      "title": "Le New York Times attaque SpaceX pour Grok et le copyright",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQdHRuOTRkNUc1eE9xd3VRODRYTWdROFg4Z1VCQnplUXNGVkNTNC14Q3phMDBaelZWNjJUTTY2czRQY2VTOWJhd1RwclRRZndqTlhLN1BHTFRBZGtqYzBpSzRSdFJlcFRXREp0V0Y0eXRNTUdlaHRlOExDSGJrdFhTYnJnUUUzYTllUXAxYnpuR0ExOU9jZVFpQ0ZKY0RYbXFiT190Q05RdXl1MGRI?oc=5",
+      "source": "Meteora Web",
+      "date": "2026-12-08T15:14:16+00:00"
     },
     {
       "title": "Droit d’auteur : une cour d’appel américaine rouvre la voie à une plainte contre OpenAI",
@@ -55,24 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOTRaTGtjWHFjMTVpRjJGTUZYbkYzZkNJMkswVDh1VGZFV2lfRzhfN0JEOUowWUVLMzQtQjBQc1hVcDdaTVBSdzNzdTI3UVFLZE5IVWQyTEwyLTQtazkwTkNiaWVEa2FJNS1uRHpEeTB1bzBBM3hHZ29uR0tUVVRyUzBTZDQyUWY3YV8wNGtDVVlhZ1BmeFp0N0ltXy1yWTZGenJQUzZ1Znc?oc=5",
       "source": "Clubic.com",
       "date": "2026-12-03T06:30:00+00:00"
-    },
-    {
-      "title": "Google attaquée en justice pour l’intégration forcée de Gemini dans les écoles américaines",
-      "link": "https://next.ink/271542/google-attaquee-en-justice-pour-lintegration-forcee-de-gemini-dans-les-ecoles-americaines/",
-      "source": "Next",
-      "date": "2026-12-02T11:27:18+00:00"
-    },
-    {
-      "title": "Apple accuse OpenAI d’avoir dérobé 481 secrets d’affaires",
-      "link": "https://next.ink/271439/apple-accuse-openai-davoir-derobe-481-secrets-daffaires/",
-      "source": "Next",
-      "date": "2026-12-02T08:28:00+00:00"
-    },
-    {
-      "title": "OpenAI fait face à sa première action en justice pour violation de droits d'auteur aux Pays-Bas.",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZHVrLS1MeUwtX1h0RmNBQ1BFSUN5U21pZ2FwWnd6QmxIRldzeHJjTmJuTkhJTHRrVEd2U0l0MzVOTDd4WENFM0N5MUo5VlM3ZDlISVBRWWg4OFl6VTRwUktQalZvU2lfdVZGbnVpbENiRU4xdnZBNjBUOHRUZTlValdjOA?oc=5",
-      "source": "Vietnam.vn",
-      "date": "2026-12-02T08:00:00+00:00"
     }
   ]
 }
