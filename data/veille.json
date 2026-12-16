@@ -1,6 +1,6 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-13T20:46:25+00:00",
+  "updated": "2026-12-16T01:49:30+00:00",
   "articles": [
     {
       "title": "Droit d'auteur : une victoire judiciaire majeure pour l'IA",
@@ -51,10 +51,16 @@
       "date": "2026-12-08T15:14:16+00:00"
     },
     {
+      "title": "New York Times poursuit SpaceXSI pour violation de droits d'auteur de Grok.",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ041bjJwYjdJeEF1STZHdVZWQXFWLUNFNlJaRjNyTFo5a0F3R2ZxWXRrLTE1UTdCQ0N0ZDlZU09qNmwwNFIyYnBWemVrVFJ4SkRkM2R0YTRMVkI0QVBDdzhRSEYyeGNCQk4xUy1Ja2pHdDVCX05JLV9YNlFtejY0dF85WndHZ0VZ?oc=5",
+      "source": "fr.qz.com",
+      "date": "2026-12-08T08:00:00+00:00"
+    },
+    {
       "title": "Droit d’auteur : une cour d’appel américaine rouvre la voie à une plainte contre OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSl9LUnptVWpsbDFvTzNONmpiMUtnMVBmUEQ4RDhpVnpJRnZQaGFicWlRMWZ6UWJsaUVOQkd2dTh3endCamNYSEZPVnU4TW5ZYjBoZmEzZWFiSGl0cVpvMGcxOGtYeHJlWXlWMHRjc2k3RlU4d2NTS2FSWm5SYWV0eE5mZDhPaWtJeGpWT2VXOVZ3VXM2dmVaNkZNMjFMdXV2R0ZxOTR2TUlmUQ?oc=5",
       "source": "Libnanews",
-      "date": "2026-12-07T00:26:47+00:00"
+      "date": "2026-12-07T08:00:00+00:00"
     },
     {
       "title": "Droit d’auteur, marquage C2PA et usage commercial des images IA",
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3VkVjFrZTQ5LUhTbnRxN2NXWkxpdVFYdFhLNHZvdEFyWElydFdDRHF1eExfTHljdW1BSzlfZEVRTWs0dVBhVGFaZXpsNXhJdFV0MWhuT3dsaFJFeS1FRno4QkREald0dHNvVUh4X2xVNDNFSjE5blIyMFJmRm1POWoxTkF3eWtRQXBZVzBncHl3UGYtd1E?oc=5",
       "source": "Unite.AI",
       "date": "2026-12-04T21:03:03+00:00"
-    },
-    {
-      "title": "Tribunal de Nivelles : ouverture du procès d’un trentenaire pédocriminel, le parquet demande 12 ans de prison",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYXN6RlBsbUR5eHcwU0J4NVFpOUw4WjVpbGlaTEU5X0RBZnNyZEcwaDVYZVV2RzNiMVF1RkR3WXFtUnlJdGhNYmhpS2RPQXlac2FhTXJRdExCSUUwZE15YS1mYmNXMG94a2kxdk53OVZnOU9xclVkUWsycVh0MGUzUVI3ZmVCVEtpRmhvYklZeXE2QXY5XzVoYkR0T2pMaG5YQWVidGJ2dm96VDF1WTFwQWc4MUtzRUF4aE5EQXlHY3htMFBMNjhRZVhoWTFDVVY2aUl3MDlkTEpUZk0?oc=5",
-      "source": "RTBF",
-      "date": "2026-12-03T18:44:52+00:00"
     }
   ]
 }
