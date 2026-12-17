@@ -1,7 +1,19 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-16T01:49:30+00:00",
+  "updated": "2026-12-17T12:14:28+00:00",
   "articles": [
+    {
+      "title": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
+      "link": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
+      "source": "Next",
+      "date": "2026-12-17T07:57:00+00:00"
+    },
+    {
+      "title": "Getty Images : victoire judiciaire majeure pour l'IA contre le droit d'auteur",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGNFUlJtWGZ6N2FfLUUta3NlaUhrT21kdmQ1V0RtQzZBUFEwMnluaEEyU0hHZUtpYWdTNTluTVM3QnJTT2pPNDh2OU90N2JlMC1ROExvN0NzekFvMWlYN3ZSQ0ZRZ0dqU085WlRXc3lfcHlmZ3RlTy1hRUh3NEtvQ1ljWE1IalVhSE9rV2ZwZjBoc1dSZ1U3NHNoMzktdzdxZTlXeWZjdXpxTHRhTFJvdFJWdjBsNFhMcmRxTmtCXy1EQk5ZNGc?oc=5",
+      "source": "ActuaLitté.com",
+      "date": "2026-12-13T14:14:00+00:00"
+    },
     {
       "title": "Droit d'auteur : une victoire judiciaire majeure pour l'IA",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamJkV2pWaW0xUmdtc3hwX3J5WkF2bkh6Y29LdEdfSHgwYmpKbTNWYm8xcGtXTkoxdjBzZml2RXQ5d2FtTUkwMnU0cEtMQnBTVzJzcHpVVXdOYVZpREZRZHlNU3pxdnZCZnRoZjBfOE5LWS0yb1VZT18tQkw4YjdiXzdmalh0a0pvc0NlOUpNT0VDekQxRDFMdE80MlFoNjJjaGdrZng0RW5IdHo5?oc=5",
@@ -61,18 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSl9LUnptVWpsbDFvTzNONmpiMUtnMVBmUEQ4RDhpVnpJRnZQaGFicWlRMWZ6UWJsaUVOQkd2dTh3endCamNYSEZPVnU4TW5ZYjBoZmEzZWFiSGl0cVpvMGcxOGtYeHJlWXlWMHRjc2k3RlU4d2NTS2FSWm5SYWV0eE5mZDhPaWtJeGpWT2VXOVZ3VXM2dmVaNkZNMjFMdXV2R0ZxOTR2TUlmUQ?oc=5",
       "source": "Libnanews",
       "date": "2026-12-07T08:00:00+00:00"
-    },
-    {
-      "title": "Droit d’auteur, marquage C2PA et usage commercial des images IA",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRExCdkRDREVSZmd2dGtRMklIRjNIMGxTcFgyVE9zaWdoMmtGUUY4SUh4Ulk1eEpkcVBjay1LOHBNNUZxS19OWXR5c01LZ1ZMY040SVVkNnczcFhkVmd0TW1mX1E5Q2lOdE50V01zMTQ5aXRnMFo3UEpzNWEwbG5WLQ?oc=5",
-      "source": "Linformatique.org",
-      "date": "2026-12-06T12:13:39+00:00"
-    },
-    {
-      "title": "La Cour d’appel des États-Unis pour le deuxième circuit autorise la poursuite de l’action modifiée fondée sur le DMCA contre OpenAI",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT3VkVjFrZTQ5LUhTbnRxN2NXWkxpdVFYdFhLNHZvdEFyWElydFdDRHF1eExfTHljdW1BSzlfZEVRTWs0dVBhVGFaZXpsNXhJdFV0MWhuT3dsaFJFeS1FRno4QkREald0dHNvVUh4X2xVNDNFSjE5blIyMFJmRm1POWoxTkF3eWtRQXBZVzBncHl3UGYtd1E?oc=5",
-      "source": "Unite.AI",
-      "date": "2026-12-04T21:03:03+00:00"
     }
   ]
 }
