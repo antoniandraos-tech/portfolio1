@@ -1,6 +1,6 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-19T11:22:40+00:00",
+  "updated": "2026-12-20T11:29:22+00:00",
   "articles": [
     {
       "title": "Newsweek engage la première action collective d’éditeur contre OpenAI",
@@ -51,6 +51,12 @@
       "date": "2026-12-17T12:38:35+00:00"
     },
     {
+      "title": "Les maisons de disques contestent une décision provisoire sur l’entraînement d’OpenAI en Inde",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXJWU2poVHVNQ01yT3VwOXprbVNaeGxnNUFLNk5pWEU0RFowdmloTVJrZzM0RjhUNVdJdjFEMlNSb3FuWU91bDRDR0VzUjBxRVl4SnVkYkZnZGRmVlFRY0xlSGNGSDNhUUtZc1dLS0MtUlUzY1k4RThYTjZaamFCNGN0VGdGR3F1RW5yNGNoQjk1TW5m?oc=5",
+      "source": "Unite.AI",
+      "date": "2026-12-17T11:49:05+00:00"
+    },
+    {
       "title": "Quatre États US veulent faire suspendre le développement des IA les plus dangereuses",
       "link": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
       "source": "Next",
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamJkV2pWaW0xUmdtc3hwX3J5WkF2bkh6Y29LdEdfSHgwYmpKbTNWYm8xcGtXTkoxdjBzZml2RXQ5d2FtTUkwMnU0cEtMQnBTVzJzcHpVVXdOYVZpREZRZHlNU3pxdnZCZnRoZjBfOE5LWS0yb1VZT18tQkw4YjdiXzdmalh0a0pvc0NlOUpNT0VDekQxRDFMdE80MlFoNjJjaGdrZng0RW5IdHo5?oc=5",
       "source": "ActuaLitté.com",
       "date": "2026-12-13T14:14:00+00:00"
-    },
-    {
-      "title": "Getty Images perd son recours contre Stability AI",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRU1ERTc5Y0RYdGpSdEhTd3JGR3c2UGFGVk9wb3hTM2IzUVhEd0NmZ2ctVEpuM1l5YkhmVVJ2U3lfcFRNS0JTMkEwaW1qSThoeFVUQkh1b0hFMWNVYnpXYVlPQXlwMnRaTnJYb1I2Zm5OVjRGWURkbktkeGU4OVRsV0Y1TmY3UUJDMEhwdjd4VTM1akxMZWxpaE1PY3ZVX2h0VWdEUE55ZnZDTnVSQUJRd1lFZkJwamNMRENTZ0pHdw?oc=5",
-      "source": "KarloBag.eu",
-      "date": "2026-12-11T03:19:19+00:00"
     }
   ]
 }
