@@ -1,7 +1,19 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-20T11:29:22+00:00",
+  "updated": "2026-12-21T13:59:10+00:00",
   "articles": [
+    {
+      "title": "Newsweek accuse OpenAI d’utiliser des milliers d’articles sans autorisation pour entraîner l’IA",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5WS0FjOFU5N0RoekdxWU1od1Jyb3FsaGdXYk9pcmUzNVo1MkRRTGhUOUhlNVkxUUVHSXBLOFBOanNrSFZVNTRtQzlB?oc=5",
+      "source": "VOI.ID",
+      "date": "2026-12-20T23:36:25+00:00"
+    },
+    {
+      "title": "En Inde, quatre labels contestent un jugement sur OpenAI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPd1IxTlNDZ0E1bTByTElQTUlIOTBudVhCRHpLaUp5cEVIMkhfU3pUT1Jsd0xDQjVOeGgxU0pZTUhqdDVPb3pVblRDYUY1cmRVOTVhVUQ3RF9MTnEybGJEdXNnUnN5cHR0c3FGNnM3SHJmX05vN3pxX0dkUks2X2hHVzFocE9hVGZnQkFJTGVYWQ?oc=5",
+      "source": "Brief IA",
+      "date": "2026-12-20T16:09:00+00:00"
+    },
     {
       "title": "Newsweek engage la première action collective d’éditeur contre OpenAI",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOM281TEhQVGFJbXd6NWtPS25WWFgtSTFYZUJhMDhDZnZoNF8ybnhQSTFWTVdjUU5VUElQRDZkUllvNFBfXzlsdFVTS1BzWHpaWFYzbUNQWENKb0tJbTl1d3AzQ19UeV9xTUN3TUVvNTZYcEJwbEdjVEw4b0M5ZTZZQUVjXzlHVVUwb25xVWctQXZJNldKbk1ld1lBamtYTzZQZHNrNTFIMTZsZw?oc=5",
@@ -61,18 +73,6 @@
       "link": "https://next.ink/274307/quatre-etats-us-veulent-faire-suspendre-le-developpement-des-ia-les-plus-dangereuses/",
       "source": "Next",
       "date": "2026-12-17T07:57:00+00:00"
-    },
-    {
-      "title": "Getty Images : victoire judiciaire majeure pour l'IA contre le droit d'auteur",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeGNFUlJtWGZ6N2FfLUUta3NlaUhrT21kdmQ1V0RtQzZBUFEwMnluaEEyU0hHZUtpYWdTNTluTVM3QnJTT2pPNDh2OU90N2JlMC1ROExvN0NzekFvMWlYN3ZSQ0ZRZ0dqU085WlRXc3lfcHlmZ3RlTy1hRUh3NEtvQ1ljWE1IalVhSE9rV2ZwZjBoc1dSZ1U3NHNoMzktdzdxZTlXeWZjdXpxTHRhTFJvdFJWdjBsNFhMcmRxTmtCXy1EQk5ZNGc?oc=5",
-      "source": "ActuaLitté.com",
-      "date": "2026-12-13T14:14:00+00:00"
-    },
-    {
-      "title": "Droit d'auteur : une victoire judiciaire majeure pour l'IA",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQamJkV2pWaW0xUmdtc3hwX3J5WkF2bkh6Y29LdEdfSHgwYmpKbTNWYm8xcGtXTkoxdjBzZml2RXQ5d2FtTUkwMnU0cEtMQnBTVzJzcHpVVXdOYVZpREZRZHlNU3pxdnZCZnRoZjBfOE5LWS0yb1VZT18tQkw4YjdiXzdmalh0a0pvc0NlOUpNT0VDekQxRDFMdE80MlFoNjJjaGdrZng0RW5IdHo5?oc=5",
-      "source": "ActuaLitté.com",
-      "date": "2026-12-13T14:14:00+00:00"
     }
   ]
 }
