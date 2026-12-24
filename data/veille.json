@@ -1,11 +1,17 @@
 {
   "theme": "L'IA générative face au droit d'auteur",
-  "updated": "2026-12-23T12:58:27+00:00",
+  "updated": "2026-12-24T13:05:11+00:00",
   "articles": [
     {
+      "title": "Le médecin de Maradona, Leopoldo Luque, condamné à dix ans de prison.",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBUakFNZ1F6cGFTZnhSZlBIWGlxcXRBSEtrQWctVnFXNHFXWkVOemtIZEJhdV9KNlVxSTl0MmVvYmFVMEp6ajBaM1RydlVUdU1WRGxkUkhya3V5eVFhOFRIek04dmVLS3E0OF9xQWcweXpuQm95eGFtYlQ3VVM3eTA?oc=5",
+      "source": "Aurora Israel",
+      "date": "2026-12-22T20:46:10+00:00"
+    },
+    {
       "title": "Epic Games s’explique sur l’interdiction d’entraîner des IA sur Fortnite",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYkUxTTY5MFBzQ0l2Vk1seFpvTHdHV25VTlVEUUtNVV8xbW9HU1RXOVdBdmRMdVEteUYzamNFY3BKcU9pelJiTkhCUFJYMEN5V0UzYmxlMUhyMHprU1NrbEV1TVQ0VUNhZHdRSDN4NUM4TWpGa1J6Qmoyblg4ZDAwN0VGcHdMOHhIQWxHdXpNd0RpUWlSN0tlV3ZB?oc=5",
-      "source": "Next.ink",
+      "link": "https://next.ink/275123/epic-games-sexplique-sur-linterdiction-dentrainer-des-ia-sur-fortnite/",
+      "source": "Next",
       "date": "2026-12-22T12:37:00+00:00"
     },
     {
@@ -67,12 +73,6 @@
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbWNWU3IwdTBBRXZUNlpRdDhkY0lxZW1SVW9Ed3NfLUxHY3A0QWZmS1J4OTNLLXliZmYyZ2RiYXQ1aTlFaThKcUxXN0s2MVVuS0hfZ0FFb04xZWpuRXZneXF1Rk9jQVhCV2FwaDBJWkJETlJDZTZ2bERENVZhNVplZElKQXd2WFY4d1cwelRuSjloU2c3MDB3SGh4cmxxamp2ZkZYVFJmNm1FYW91QUU1R2xkdjVzRmZmbnBGSk5YRQ?oc=5",
       "source": "KarloBag.eu",
       "date": "2026-12-17T12:38:35+00:00"
-    },
-    {
-      "title": "Les maisons de disques contestent une décision provisoire sur l’entraînement d’OpenAI en Inde",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWXJWU2poVHVNQ01yT3VwOXprbVNaeGxnNUFLNk5pWEU0RFowdmloTVJrZzM0RjhUNVdJdjFEMlNSb3FuWU91bDRDR0VzUjBxRVl4SnVkYkZnZGRmVlFRY0xlSGNGSDNhUUtZc1dLS0MtUlUzY1k4RThYTjZaamFCNGN0VGdGR3F1RW5yNGNoQjk1TW5m?oc=5",
-      "source": "Unite.AI",
-      "date": "2026-12-17T11:49:05+00:00"
     }
   ]
 }
